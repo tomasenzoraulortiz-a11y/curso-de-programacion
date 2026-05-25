@@ -1,0 +1,5 @@
+1_un kilo de pan
+2_coca cola
+3_arina
+4_azucar
+5_hierba mate
